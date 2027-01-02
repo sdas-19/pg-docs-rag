@@ -5,7 +5,7 @@ app = FastAPI()
 
 
 class QuestionRequest(BaseModel):
-    question: str
+        question: str
 
 
 @app.get("/")
